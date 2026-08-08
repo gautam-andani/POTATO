@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+  color: #20243a;
+  padding: 20px;
+}
+
+.game {
+  width: min(600px, 100%);
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+p {
+  margin: 8px 0 20px;
+  color: #6b7280;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  border: 4px solid #20243a;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+}
+
+.cell {
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: clamp(10px, 2vw, 15px);
+  border: 1px solid #d8dcef;
+  background: #fff;
+}
+
+.cell:nth-child(4n) {
+  background: #ffe5e5;
+}
+
+.cell:nth-child(4n + 1) {
+  background: #e5f0ff;
+}
+
+.start {
+  background: #c9f7d5 !important;
+  color: #16803c;
+}
+
+.controls {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.player {
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #d8dcef;
+  font-weight: bold;
+}
+
+.dice {
+  font-size: 32px;
+  padding: 4px 12px;
+  background: white;
+  border-radius: 12px;
+}
+
+button {
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: #5b63d8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #474fbd;
+}
